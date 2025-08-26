@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Servicios - Unidad de Simulación de Posgrados UNAM</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Aplicar la fuente Inter y un antialiasing más suave */
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Colores personalizados de la UNAM */
+        .bg-unam-blue { background-color: #002B7A; }
+        .text-unam-blue { color: #002B7A; }
+        .hover\:bg-unam-blue-dark:hover { background-color: #001D52; }
+        
+        .bg-unam-gold { background-color: #C69214; }
+        .text-unam-gold { color: #C69214; }
+        .hover\:text-unam-gold-dark:hover { color: #A07610; }
+
+        .section-fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Estilos para el Lightbox (modal de imagen) */
+        .lightbox {
+            transition: opacity 0.3s ease;
+        }
+        .lightbox-image {
+            transition: transform 0.3s ease;
+            max-width: 90vw;
+            max-height: 90vh;
+        }
+        
+        /* Cursor de puntero para las imágenes de la galería */
+        .gallery-img {
+            cursor: pointer;
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .gallery-img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Contenedor Principal -->
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+
+        <!-- Encabezado y Hero Section -->
+        <header class="text-center mb-16 md:mb-24">
+            <!-- Contenedor de Logos -->
+            <div class="flex justify-center items-center gap-8 md:gap-12 mb-8">
+                <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756222181/LOGOPOS_l9cbq5.png" alt="Logo Posgrados UNAM" class="h-16 md:h-20 w-auto">
+                <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1749508545/cesiq_logo_placeholder_vnh8jh.png" alt="Logo CESIQ Unidad de Simulación" class="h-16 md:h-20 w-auto">
+            </div>
+
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-unam-blue tracking-tight mb-4">
+                UNIDAD DE SIMULACIÓN DE POSGRADOS UNAM
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto">
+                Descubra nuestros espacios de alta especialidad, diseñados para la formación, innovación y colaboración profesional.
+            </p>
+        </header>
+
+        <!-- Listado de Servicios -->
+        <div class="space-y-20 md:space-y-28">
+
+            <!-- Servicio 1: Quirófanos -->
+            <section class="section-fade-in grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+                <div class="md:order-last">
+                    <div class="grid grid-cols-2 grid-rows-2 gap-4">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219678/IMG_20240829_144619_l0pfci.jpg" alt="Quirófano vista 1" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219679/IMG-20250822-WA0005_jw6tni.jpg" alt="Quirófano vista 2" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219679/IMG_20250222_074953_cdzrg5.jpg" alt="Quirófano vista 3" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219678/IMG-20250824-WA0029_vi98gs.jpg" alt="Quirófano detalle 1" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Quirófanos de Alta Fidelidad</h2>
+                    <p class="text-slate-600 text-base md:text-lg leading-relaxed">
+                        Equipados con tecnología de punta para simulaciones quirúrgicas, entrenamiento de equipos y desarrollo de nuevas técnicas. Un entorno controlado para la práctica médica avanzada.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Servicio 2: Salas de Simulación -->
+            <section class="section-fade-in grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+                <div>
+                    <div class="grid grid-cols-2 grid-rows-2 gap-4">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756220886/WhatsApp_Image_2025-08-26_at_09.01.27_j0mubg.jpg" alt="Escenario de simulación 1" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756220885/WhatsApp_Image_2025-08-26_at_09.04.11_i6kgkx.jpg" alt="Escenario de simulación 2" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756220885/WhatsApp_Image_2025-08-26_at_09.06.44_fgv4hh.jpg" alt="Escenario de simulación 3" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756220884/WhatsApp_Image_2025-08-26_at_09.05.35_a6i9v3.jpg" alt="Escenario de simulación 4" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Salas de Simulación Clínica</h2>
+                    <p class="text-slate-600 text-base md:text-lg leading-relaxed">
+                        Espacios versátiles que replican entornos hospitalarios para el entrenamiento en escenarios complejos, comunicación y trabajo en equipo.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Servicio 3: Auditorios -->
+            <section class="section-fade-in grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+                <div class="md:order-last">
+                    <div class="grid grid-cols-2 grid-rows-2 gap-4">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219884/ocaranza_yjza0i.png" alt="Auditorio Ocaranza" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219883/guevara_p2man5.png" alt="Auditorio Guevara" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219883/Dr._Ram%C3%B3n_de_la_Fuente_Mu%C3%B1iz._qxdmfn.jpg" alt="Auditorio Ramón de la Fuente" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219677/IMG_20250210_083619_vchyrh.jpg" alt="Aula Magna" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Auditorios y Aulas Magnas</h2>
+                    <p class="text-slate-600 text-base md:text-lg leading-relaxed">
+                        Ideales para conferencias, congresos y eventos corporativos. Equipados con sistemas audiovisuales de última generación para una comunicación efectiva.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Servicio 4: Área de Alimentos -->
+            <section class="section-fade-in grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+                <div>
+                     <div class="grid grid-cols-2 grid-rows-2 gap-4">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219678/IMG-20250820-WA0000_myg4pk.jpg" alt="Servicio de catering" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219680/IMG_20250822_121339_pqobh6.jpg" alt="Estación de coffee break" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219676/WhatsApp_Image_2025-08-25_at_09.23.41_vngezi.jpg" alt="Carpa para eventos exteriores" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                        <img src="https://res.cloudinary.com/du9jwdogj/image/upload/v1756219676/WhatsApp_Image_2025-08-25_at_09.35.48_hvzvfc.jpg" alt="Montaje interior de la carpa" class="gallery-img rounded-xl shadow-lg" onerror="this.onerror=null;this.src='https://placehold.co/400x300/e2e8f0/4a5568?text=Imagen';">
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Área de Alimentos y Networking</h2>
+                    <p class="text-slate-600 text-base md:text-lg leading-relaxed">
+                        Ofrecemos servicios de catering y espacios confortables, incluyendo carpas para eventos, facilitando la interacción y el networking entre los asistentes.
+                    </p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Sección de Ubicación -->
+        <section class="section-fade-in text-center mt-24 md:mt-32 py-16 bg-white rounded-2xl shadow-xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Ubicación</h2>
+            <p class="text-slate-600 max-w-2xl mx-auto text-lg mb-8">
+                División de Estudios de Posgrado, Facultad de Medicina, UNAM, <br>
+                Cto. de los Posgrados 3000-Edificio B Segundo Piso, C.U., 04510 Ciudad de México, CDMX
+            </p>
+            <a href="https://www.google.com/maps/search/?api=1&query=Divisi%C3%B3n+Estudios+de+posgrado,+Facultad+de+Medicina,+UNAM,+Cto.+de+los+Posgrados+3000-Edificio+B+Segundo+Piso,+C.U.,+04510+Ciudad+de+M%C3%A9xico,+CDMX" target="_blank" rel="noopener noreferrer" class="inline-block bg-unam-blue text-white font-semibold py-3 px-6 rounded-lg hover:bg-unam-blue-dark transition-colors duration-300">
+                Ver en Google Maps
+            </a>
+        </section>
+
+        <!-- Pie de Página -->
+        <footer class="text-center mt-24 border-t border-slate-200 pt-10">
+            <p class="text-slate-800 font-bold text-lg">Dr. Jesús Tapia Jurado</p>
+            <p class="text-slate-600 mb-6">Jefe de la Unidad de Simulación de Posgrado (USIP)</p>
+
+            <div class="space-y-1">
+                <p class="text-unam-blue font-medium">cesiq.unam@gmail.com</p>
+                <p class="text-slate-700 font-medium">55 5623 7255 (Horario de atención: 8:00 a 14:00 hrs)</p>
+                <p class="text-slate-700 font-medium">55 5623 2300 ext. 45678</p>
+            </div>
+
+            <div class="mt-8">
+                 <p class="text-slate-500 text-sm">Unidad de Simulación de Posgrados | Facultad de Medicina, UNAM</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Modal Lightbox para imágenes -->
+    <div id="lightbox" class="lightbox fixed inset-0 bg-black bg-opacity-80 flex items-center justify-center p-4 z-50 opacity-0 pointer-events-none">
+        <img id="lightbox-image" src="" alt="Vista ampliada" class="lightbox-image rounded-lg shadow-2xl">
+    </div>
+
+    <script>
+        // --- Lógica para el Lightbox ---
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.getElementById('lightbox-image');
+        const galleryImages = document.querySelectorAll('.gallery-img');
+
+        // Abre el lightbox al hacer clic en una imagen de la galería
+        galleryImages.forEach(image => {
+            image.addEventListener('click', () => {
+                const imageUrl = image.getAttribute('src');
+                lightboxImage.setAttribute('src', imageUrl);
+                lightbox.classList.remove('opacity-0', 'pointer-events-none');
+            });
+        });
+
+        // Cierra el lightbox al hacer clic fuera de la imagen
+        lightbox.addEventListener('click', (e) => {
+            if (e.target !== lightboxImage) {
+                lightbox.classList.add('opacity-0', 'pointer-events-none');
+            }
+        });
+    </script>
+
+</body>
+</html>
